@@ -15,3 +15,5 @@ Performs clean LoRA fine-tuning on the trained model and evaluates:
 
 ### `srla.py`
 A backdoor attack defense algorithm based on SRLA.
+
+This provides an illustrative example of the SRLA algorithm. Further implementation details will be released upon acceptance of the paper.
