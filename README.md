@@ -1,6 +1,6 @@
 # Backdoor Training and Defense
 
-This repository contains three scripts for backdoor training and defense experiments on text classification models.
+This repository contains three scripts for backdoor training and defense experiments.
 
 ## Introduce
 
